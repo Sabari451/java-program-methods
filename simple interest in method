@@ -1,0 +1,16 @@
+import java.util.Scanner;
+public class Main{
+     static double simpleinterest(double prin,double rat,double tim){
+        return (prin*rat*tim)/100;
+     }
+
+	public static void main(String[] args) {
+	    Scanner scan=new Scanner(System.in);
+	    double principal=scan.nextDouble();
+	    double rate=scan.nextDouble();
+	    double time=scan.nextDouble();
+	    double si=simpleinterest(principal,rate,time);
+		System.out.println(si);
+		scan.close();
+	}
+}
